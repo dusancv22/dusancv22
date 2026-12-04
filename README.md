@@ -25,11 +25,3 @@ I also founded [How to Rhino](https://howtorhino.com), where I teach Rhino and G
 | [Agent Widget](https://github.com/dusancv22/agent-widget) | Always-on-top Windows panel that shows what each AI coding agent is doing | Electron, React, TypeScript |
 
 Also: Rhino plugins [Command Show](https://github.com/dusancv22/command-show) and [Media Viewer](https://github.com/dusancv22/media-viewer), and Windows tools [ModernTextViewer](https://github.com/dusancv22/ModernTextViewer) and [Video Transcriber](https://github.com/dusancv22/Video-Transcriber-App).
-
-## How I work
-
-I build with AI-assisted development. I make the product and architecture decisions, review the code and test everything myself. Each project's README says what works today and what doesn't.
-
-## Work with me
-
-Hire me on [Upwork](https://www.upwork.com/freelancers/~0179899f9004c4dd00).
