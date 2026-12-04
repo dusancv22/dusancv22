@@ -4,7 +4,16 @@ I'm an architect turned developer. I build websites and small web and desktop ap
 
 I also founded [How to Rhino](https://howtorhino.com), where I teach Rhino and Grasshopper to designers and architects.
 
-## Selected projects
+## Live websites and products
+
+| Site | What I built | Built with |
+|---|---|---|
+| [teeachie.com](https://teeachie.com) | Teeachie, my SaaS for independent language teachers: scheduling, student records, group classes, payment records and a free student portal, with a web app, a mobile app and subscription billing | React, Vite, Expo, Astro |
+| [howtorhino.com](https://howtorhino.com) | My Rhino and Grasshopper course business: the website, payments with recurring billing, an admin dashboard and live chat | Astro, Fastify, Prisma |
+| [RhinoFrame](https://howtorhino.com/rhinoframe/) | AI rendering built into Rhino 8: turn any viewport into AI renders through a node-based workflow, without leaving Rhino | C# Rhino plugin, React, Fastify |
+| [vitalia.rs](https://vitalia.rs) | Website for an Italian language school, with sign-up forms, online student tests, checkout and an admin dashboard for the blog and SEO | Astro, Fastify, Prisma |
+
+## Open-source projects
 
 | Project | What it is | Built with |
 |---|---|---|
