@@ -1,8 +1,8 @@
-# Hi, I'm Dusan Cvetković
+# Hi, I'm Dušan Cvetković
 
 I'm an architect turned developer. I build websites and small web and desktop apps for businesses, from the first idea to a working product. See more and get in touch at [dusancv.com](https://dusancv.com).
 
-I also founded [How to Rhino](https://howtorhino.com), where I teach Rhino and Grasshopper to designers and architects.
+I also co-founded [How to Rhino](https://howtorhino.com), where I teach Rhino and Grasshopper to designers and architects.
 
 ## Live websites and products
 
